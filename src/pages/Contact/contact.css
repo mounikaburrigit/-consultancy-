@@ -1,0 +1,185 @@
+.contact-page {
+  padding: 120px 0;
+
+  background: #f8fafc;
+}
+
+.contact-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 60px;
+
+  align-items: center;
+}
+
+.contact-grid h1 {
+  font-size: 56px;
+
+  margin-bottom: 20px;
+
+  color: #0f172a;
+}
+
+.contact-grid p {
+  color: #64748b;
+
+  line-height: 1.8;
+}
+
+.contact-form {
+  background: white;
+
+  padding: 50px;
+
+  border-radius: 30px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 18px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e2e8f0;
+
+  outline: none;
+}
+
+.contact-form textarea {
+  height: 140px;
+
+  resize: none;
+}
+
+.contact-form button {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+
+  border: none;
+
+  padding: 18px;
+
+  border-radius: 50px;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+/* =========================
+   LARGE TABLETS
+========================= */
+
+@media screen and (max-width: 1200px) {
+  .contact-grid h1 {
+    font-size: 48px;
+  }
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media screen and (max-width: 992px) {
+  .contact-page {
+    padding: 100px 0;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .contact-left {
+    text-align: center;
+  }
+
+  .contact-grid h1 {
+    font-size: 42px;
+  }
+
+  .contact-form {
+    padding: 40px;
+  }
+}
+
+/* =========================
+   MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .contact-page {
+    padding: 80px 0;
+  }
+
+  .contact-grid {
+    gap: 40px;
+  }
+
+  .contact-grid h1 {
+    font-size: 34px;
+
+    line-height: 1.2;
+  }
+
+  .contact-grid p {
+    font-size: 15px;
+  }
+
+  .contact-form {
+    padding: 30px 22px;
+
+    border-radius: 24px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 16px;
+
+    font-size: 15px;
+  }
+
+  .contact-form button {
+    width: 100%;
+
+    padding: 16px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media screen and (max-width: 480px) {
+  .contact-grid h1 {
+    font-size: 28px;
+  }
+
+  .contact-grid p {
+    font-size: 14px;
+  }
+
+  .contact-form {
+    padding: 24px 18px;
+  }
+
+  .contact-form textarea {
+    height: 120px;
+  }
+}

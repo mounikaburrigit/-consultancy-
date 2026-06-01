@@ -1,0 +1,133 @@
+/* =========================
+   LARGE TABLETS
+========================= */
+
+@media screen and (max-width: 1200px) {
+  .benefits-grid,
+  .about-stats,
+  .universities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-left h1,
+  .about-left h1,
+  .canada-left h1,
+  .australia-left h1 {
+    font-size: 56px;
+  }
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media screen and (max-width: 992px) {
+  .hero-content,
+  .about-hero,
+  .canada-hero,
+  .australia-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left,
+  .about-left,
+  .canada-left,
+  .australia-left {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .benefits-grid,
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .universities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left h1,
+  .about-left h1,
+  .canada-left h1,
+  .australia-left h1 {
+    font-size: 48px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .nav-links,
+  .desktop-btn {
+    display: none;
+  }
+
+  .mobile-menu-icon {
+    display: flex;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+  }
+
+  .benefits-grid,
+  .about-stats,
+  .universities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left h1,
+  .about-left h1,
+  .canada-left h1,
+  .australia-left h1 {
+    font-size: 38px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .university-card img {
+    height: 220px;
+  }
+
+  .university-content button {
+    width: 100%;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media screen and (max-width: 480px) {
+  .hero-left h1,
+  .about-left h1,
+  .canada-left h1,
+  .australia-left h1 {
+    font-size: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .benefit-card,
+  .about-stat-card {
+    padding: 28px 20px;
+  }
+}

@@ -1,0 +1,265 @@
+.usa-universities-page {
+  background: linear-gradient(
+    to bottom right,
+    #eff6ff,
+    #f8fafc
+  );
+
+  padding-bottom: 120px;
+}
+
+/* HERO */
+
+.usa-universities-hero {
+  padding: 140px 0 100px;
+
+  text-align: center;
+}
+
+.usa-hero-content {
+  max-width: 900px;
+
+  margin: auto;
+}
+
+.usa-hero-content span {
+  background: white;
+
+  color: #2563eb;
+
+  padding: 12px 24px;
+
+  border-radius: 50px;
+
+  font-weight: 600;
+
+  display: inline-block;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.usa-hero-content h1 {
+  font-size: 72px;
+
+  line-height: 1.1;
+
+  color: #0f172a;
+
+  margin-bottom: 25px;
+}
+
+.usa-hero-content p {
+  color: #64748b;
+
+  font-size: 18px;
+
+  line-height: 1.9;
+}
+
+/* CARDS */
+
+.usa-university-wrapper {
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 35px;
+}
+
+.usa-university-card {
+  background: white;
+
+  border-radius: 35px;
+
+  overflow: hidden;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+
+  transition: 0.4s ease;
+
+  position: relative;
+}
+
+.usa-university-card:hover {
+  transform: translateY(-12px);
+}
+
+/* IMAGE */
+
+.usa-card-image {
+  position: relative;
+}
+
+.usa-card-image img {
+  width: 100%;
+
+  height: 280px;
+
+  object-fit: cover;
+}
+
+.usa-ranking {
+  position: absolute;
+
+  top: 20px;
+
+  left: 20px;
+
+  background: white;
+
+  padding: 10px 18px;
+
+  border-radius: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.usa-ranking svg {
+  color: #f59e0b;
+}
+
+/* CONTENT */
+
+.usa-card-content {
+  padding: 35px;
+}
+
+.usa-location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.usa-location svg {
+  color: #2563eb;
+}
+
+.usa-location p {
+  color: #64748b;
+}
+
+.usa-card-content h2 {
+  font-size: 32px;
+
+  line-height: 1.3;
+
+  color: #0f172a;
+
+  margin-bottom: 20px;
+}
+
+.usa-description {
+  color: #64748b;
+
+  line-height: 1.9;
+
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.usa-card-content button {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+  );
+
+  border: none;
+
+  padding: 16px 28px;
+
+  border-radius: 50px;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  transition: 0.3s ease;
+}
+
+.usa-card-content button:hover {
+  transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 1200px) {
+  .usa-university-wrapper {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .usa-hero-content h1 {
+    font-size: 58px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .usa-universities-hero {
+    padding: 120px 0 80px;
+  }
+
+  .usa-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .usa-hero-content p {
+    font-size: 16px;
+  }
+
+  .usa-university-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .usa-card-content {
+    padding: 28px 22px;
+  }
+
+  .usa-card-content h2 {
+    font-size: 26px;
+  }
+
+  .usa-card-image img {
+    height: 240px;
+  }
+
+  .usa-card-content button {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .usa-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .usa-card-content h2 {
+    font-size: 22px;
+  }
+
+  .usa-description {
+    font-size: 14px;
+  }
+}

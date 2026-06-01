@@ -1,0 +1,481 @@
+.usa-page {
+  padding: 120px 0;
+
+  background: linear-gradient(
+    to bottom right,
+    #eff6ff,
+    #f8fafc
+  );
+
+  overflow: hidden;
+}
+
+/* HERO */
+
+.usa-hero {
+  display: grid;
+
+  grid-template-columns: 1.1fr 0.9fr;
+
+  gap: 80px;
+
+  align-items: center;
+
+  margin-bottom: 120px;
+}
+
+.usa-tag {
+  background: white;
+
+  padding: 12px 24px;
+
+  border-radius: 50px;
+
+  color: #2563eb;
+
+  font-weight: 600;
+
+  display: inline-block;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.usa-content h1 {
+  font-size: 72px;
+
+  line-height: 1.1;
+
+  color: #0f172a;
+
+  margin-bottom: 25px;
+}
+
+.usa-content p {
+  color: #64748b;
+
+  line-height: 1.9;
+
+  font-size: 18px;
+
+  margin-bottom: 35px;
+
+  max-width: 700px;
+}
+
+/* BUTTONS */
+
+.usa-buttons {
+  display: flex;
+
+  gap: 20px;
+
+  margin-bottom: 50px;
+}
+
+.usa-primary-btn,
+.usa-secondary-btn {
+  padding: 18px 34px;
+
+  border-radius: 50px;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.usa-primary-btn {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+  );
+
+  color: white;
+
+  box-shadow: 0 10px 30px rgba(37,99,235,0.3);
+}
+
+.usa-secondary-btn {
+  background: white;
+
+  color: #0f172a;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* STATS */
+
+.usa-stats {
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.usa-stat-box {
+  background: white;
+
+  padding: 25px 30px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.usa-stat-box h2 {
+  color: #2563eb;
+
+  margin-bottom: 10px;
+}
+
+.usa-stat-box p {
+  margin: 0;
+
+  font-size: 15px;
+}
+
+/* IMAGE */
+
+.usa-image img {
+  width: 100%;
+
+  height: 700px;
+
+  object-fit: cover;
+
+  border-radius: 40px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+/* FEATURES */
+
+.usa-features {
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 30px;
+
+  margin-bottom: 120px;
+}
+
+.usa-feature-card {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 30px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  transition: 0.3s ease;
+}
+
+.usa-feature-card:hover {
+  transform: translateY(-10px);
+}
+
+.usa-feature-card svg {
+  font-size: 42px;
+
+  color: #2563eb;
+
+  margin-bottom: 20px;
+}
+
+.usa-feature-card h3 {
+  margin-bottom: 15px;
+
+  color: #0f172a;
+}
+
+.usa-feature-card p {
+  color: #64748b;
+
+  line-height: 1.8;
+}
+
+/* UNIVERSITIES */
+
+.usa-heading {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.usa-heading span {
+  color: #2563eb;
+
+  font-weight: 600;
+}
+
+.usa-heading h2 {
+  font-size: 56px;
+
+  margin-top: 20px;
+
+  color: #0f172a;
+}
+
+.usa-university-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 30px;
+}
+
+.usa-card {
+  background: white;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  transition: 0.3s ease;
+}
+
+.usa-card:hover {
+  transform: translateY(-10px);
+}
+
+.usa-card img {
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+}
+
+.usa-card-content {
+  padding: 30px;
+}
+
+.usa-card-content h3 {
+  margin-bottom: 15px;
+
+  color: #0f172a;
+}
+
+.usa-card-content p {
+  color: #64748b;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+}
+
+.usa-card-content button {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+  );
+
+  border: none;
+
+  padding: 14px 28px;
+
+  border-radius: 50px;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   LARGE LAPTOPS
+========================= */
+
+@media screen and (max-width: 1200px) {
+  .usa-content h1 {
+    font-size: 58px;
+  }
+
+  .usa-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .usa-university-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .usa-image img {
+    height: 600px;
+  }
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media screen and (max-width: 992px) {
+  .usa-page {
+    padding: 100px 0;
+  }
+
+  .usa-hero {
+    grid-template-columns: 1fr;
+
+    gap: 60px;
+  }
+
+  .usa-content {
+    text-align: center;
+  }
+
+  .usa-buttons,
+  .usa-stats {
+    justify-content: center;
+  }
+
+  .usa-content h1 {
+    font-size: 48px;
+  }
+
+  .usa-image img {
+    height: 520px;
+  }
+
+  .usa-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .usa-university-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .usa-heading h2 {
+    font-size: 44px;
+  }
+}
+
+/* =========================
+   MOBILE DEVICES
+========================= */
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
+
+  .usa-page {
+    padding: 80px 0;
+  }
+
+  .usa-tag {
+    font-size: 14px;
+
+    padding: 10px 20px;
+  }
+
+  .usa-content h1 {
+    font-size: 38px;
+
+    line-height: 1.2;
+  }
+
+  .usa-content p {
+    font-size: 16px;
+  }
+
+  .usa-buttons {
+    flex-direction: column;
+  }
+
+  .usa-primary-btn,
+  .usa-secondary-btn {
+    width: 100%;
+  }
+
+  .usa-stats {
+    flex-direction: column;
+  }
+
+  .usa-stat-box {
+    width: 100%;
+  }
+
+  .usa-features {
+    grid-template-columns: 1fr;
+  }
+
+  .usa-feature-card {
+    padding: 35px 25px;
+  }
+
+  .usa-heading h2 {
+    font-size: 34px;
+  }
+
+  .usa-image img {
+    height: 420px;
+  }
+
+  .usa-card img {
+    height: 220px;
+  }
+
+  .usa-card-content {
+    padding: 24px;
+  }
+
+  .usa-card-content h3 {
+    font-size: 24px;
+  }
+
+  .usa-card-content button {
+    width: 100%;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media screen and (max-width: 480px) {
+  .usa-content h1 {
+    font-size: 30px;
+  }
+
+  .usa-heading h2 {
+    font-size: 28px;
+  }
+
+  .usa-feature-card svg {
+    font-size: 34px;
+  }
+
+  .usa-feature-card h3 {
+    font-size: 20px;
+  }
+
+  .usa-feature-card p {
+    font-size: 14px;
+  }
+
+  .usa-image img {
+    height: 340px;
+  }
+
+  .usa-card-content h3 {
+    font-size: 22px;
+  }
+
+  .usa-card-content p {
+    font-size: 14px;
+  }
+}

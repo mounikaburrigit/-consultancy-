@@ -1,0 +1,279 @@
+.uk-universities-page {
+  background: #f8fafc;
+
+  padding-bottom: 120px;
+}
+
+/* HERO */
+
+.uk-universities-hero {
+  padding: 140px 0 100px;
+
+  background: linear-gradient(135deg, #111827, #1e293b);
+
+  margin-bottom: 100px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.uk-universities-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+
+  height: 500px;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border-radius: 50%;
+
+  top: -150px;
+
+  right: -150px;
+}
+
+.uk-hero-content {
+  max-width: 900px;
+
+  margin: auto;
+
+  text-align: center;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+.uk-hero-content span {
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #38bdf8;
+
+  padding: 12px 24px;
+
+  border-radius: 50px;
+
+  display: inline-block;
+
+  margin-bottom: 30px;
+
+  font-weight: 600;
+}
+
+.uk-hero-content h1 {
+  font-size: 72px;
+
+  line-height: 1.1;
+
+  color: white;
+
+  margin-bottom: 25px;
+}
+
+.uk-hero-content p {
+  color: #cbd5e1;
+
+  font-size: 18px;
+
+  line-height: 1.9;
+}
+
+/* UNIVERSITY WRAPPER */
+
+.uk-university-wrapper {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 50px;
+}
+
+/* CARD */
+
+.uk-university-card {
+  background: white;
+
+  border-radius: 40px;
+
+  overflow: hidden;
+
+  display: grid;
+
+  grid-template-columns: 420px 1fr;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+
+  transition: 0.4s ease;
+}
+
+.uk-university-card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+
+.uk-card-image img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* CONTENT */
+
+.uk-card-content {
+  padding: 60px;
+}
+
+.uk-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  padding: 12px 22px;
+
+  border-radius: 50px;
+
+  margin-bottom: 25px;
+
+  font-weight: 600;
+}
+
+.uk-card-content h2 {
+  font-size: 42px;
+
+  color: #0f172a;
+
+  margin-bottom: 25px;
+}
+
+.uk-location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.uk-location svg {
+  color: #2563eb;
+}
+
+.uk-location p {
+  color: #64748b;
+}
+
+.uk-description {
+  color: #64748b;
+
+  line-height: 1.9;
+
+  margin-bottom: 35px;
+
+  max-width: 700px;
+}
+
+/* BUTTON */
+
+.uk-card-content button {
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+
+  border: none;
+
+  padding: 16px 30px;
+
+  border-radius: 50px;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  transition: 0.3s ease;
+}
+
+.uk-card-content button:hover {
+  transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 1200px) {
+  .uk-university-card {
+    grid-template-columns: 1fr;
+  }
+
+  .uk-card-image img {
+    height: 400px;
+  }
+
+  .uk-hero-content h1 {
+    font-size: 58px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .uk-universities-hero {
+    padding: 120px 0 80px;
+  }
+
+  .uk-hero-content h1 {
+    font-size: 38px;
+  }
+
+  .uk-hero-content p {
+    font-size: 16px;
+  }
+
+  .uk-card-content {
+    padding: 35px 25px;
+  }
+
+  .uk-card-content h2 {
+    font-size: 30px;
+  }
+
+  .uk-card-image img {
+    height: 260px;
+  }
+
+  .uk-card-content button {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .uk-hero-content h1 {
+    font-size: 30px;
+  }
+
+  .uk-card-content h2 {
+    font-size: 24px;
+  }
+
+  .uk-description {
+    font-size: 14px;
+  }
+}
